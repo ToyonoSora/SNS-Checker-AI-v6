@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>SNS Checker AI V6</title><link rel="stylesheet" href="/static/style.css"></head>
+<body><header><h1>SNS Checker AI <small>V6</small></h1><p>投稿前にAIで内容を確認するデモアプリ</p></header>
+<main>
+<section id="auth" class="panel">
+<h2>アカウント</h2><div class="grid">
+<form id="loginForm"><h3>ログイン</h3><input name="username" placeholder="ユーザー名" required><input name="password" type="password" placeholder="パスワード" required><button>ログイン</button></form>
+<form id="registerForm"><h3>新規登録</h3><input name="username" placeholder="ユーザー名（3〜24文字）" required><input name="password" type="password" placeholder="パスワード（10文字以上）" required><button>登録</button></form></div><p id="authMsg" class="message"></p></section>
+<section id="app" hidden>
+<div class="toolbar panel"><div><b id="welcome"></b><p id="accountInfo"></p></div><div><button type="button" class="secondary" onclick="location.href='/post.html'">自分の投稿</button> <button id="logout" class="secondary">ログアウト</button></div></div>
+<section class="panel"><h2>投稿前チェック</h2><textarea id="postText" rows="5" maxlength="10000" placeholder="投稿したい文章を入力してください"></textarea>
+<label>画像（PNG / JPEG / WebP、8MB以下）<input id="postImage" type="file" accept="image/png,image/jpeg,image/webp"></label>
+<button id="analyze">AIで分析する</button><div id="analysis" class="result" hidden></div>
+<button id="publish" disabled>投稿する</button><p id="postMsg" class="message"></p></section>
+<section id="admin" class="panel" hidden><h2>管理者設定</h2><h3>ユーザーの危険度色</h3><div id="users"></div><h3>色別閾値</h3><div id="thresholds"></div></section>
+</section></main><footer>試作版：実際のSNSとは連携していません。</footer><script src="/static/app.js"></script></body></html>

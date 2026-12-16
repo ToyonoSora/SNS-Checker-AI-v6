@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>自分の投稿 - SNS Checker AI V6</title><link rel="stylesheet" href="/static/style.css"></head>
+<body><header><h1>SNS Checker AI <small>V6</small></h1><p>保存した自分の投稿の確認と削除</p></header>
+<main>
+<section id="needLogin" class="panel" hidden>
+<h2>ログインが必要です</h2>
+<p class="muted">投稿一覧を表示するにはログインしてください。</p>
+<p><button type="button" class="secondary" onclick="location.href='/'">トップページへ戻る</button></p>
+</section>
+<section id="postApp" hidden>
+<div class="toolbar panel">
+<div><b id="welcome"></b><p id="accountInfo"></p></div>
+<div><button type="button" class="secondary" onclick="location.href='/'">投稿前チェックへ戻る</button> <button id="logout" class="secondary">ログアウト</button></div>
+</div>
+<section class="panel">
+<h2>自分の投稿</h2>
+<div id="posts"></div>
+<p id="postMsg" class="message"></p>
+</section>
+</section>
+</main><footer>試作版：実際のSNSとは連携していません。</footer><script src="/static/post.js"></script></body></html>
